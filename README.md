@@ -13,13 +13,26 @@
 ### 😄 Pronouns:
 - She/Her/Hers
 - Try/Me
+- Thee/Thou
 - `permit pronoun any any`
+
+### 🎓 Education
+- **Master of Science**, Cybersecurity and Information Assurance, Western Governors University (due December 2026)
+- **Robinson Honors Program**, Honors Cybersecurity, Pensacola State College
+- **Bachelor of Applied Science**, Cybersecurity and Information Security (Honors), Pensacola State College
+- **Associate of Arts**, Computer Information Systems (Honors), Pensacola State College
 
 ### 🌟 Highlights
 - 🔐 NSA Codebreaker Challenge 2026 Solver
 - 🛡️ NCL 2025 Top 100
 - 🔴 CompTIA CySA+ ce certified
 - 🟢 ISC² Certified in Cybersecurity
+- ⚔️ Order of The Sword & Shield Scholar
+- 🏆 National Society of Leadership and Success Scholar
+- 🐦 Robinson Honors Program Scholar
+- 🔴 CompTIA Rising Star / Aspiring Tech Pro
+- 🟡 NISOD Scott Wright Student Essay Contest Winner
+- 🚗 Sandy Sansing Scholar
 
 ### 💬 Ask me about my giant, fluffy, Maine Coon [Cats](https://www.instagram.com/shadow.and.kira/)
 
