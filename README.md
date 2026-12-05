@@ -10,35 +10,11 @@
 
 </div>
 
-### 📂 Popular Repos
-- 🗂️ [Cybersecurity-Information](https://github.com/CodebenderCate/Cybersecurity-Information): Collegiate Cyber Competitions, NCL Tips, Cybersecurity Conferences, Twitter Lists
-- 📝 [Notes](https://github.com/CodebenderCate/Notes): Linux+, PenTest+ and CySA+ notes, CISSP cheat sheet, Bug Bounty for Beginners, PenTesting Cheat Sheet, OS hardening script
-- 🚩 [Write-Ups](https://github.com/CodebenderCate/Write-Ups): NSA Codebreaker Challenge, SANS Holiday Hack Challenge / KringleCon, NICE Challenges
-
 ### 😄 Pronouns:
 - She/Her/Hers
 - Try/Me
 - Thee/Thou
 - `permit pronoun any any`
-
-### 🎓 Education
-- **Master of Science**, Cybersecurity and Information Assurance, Western Governors University (due December 2026)
-- **Robinson Honors Program**, Honors Cybersecurity, Pensacola State College
-- **Bachelor of Applied Science**, Cybersecurity and Information Security (Honors), Pensacola State College
-- **Associate of Arts**, Computer Information Systems (Honors), Pensacola State College
-
-### 🌟 Highlights
-- 🔐 NSA Codebreaker Challenge 2026 Solver
-- 🛡️ NCL 2025 Top 100
-- 🔴 CompTIA CySA+ ce certified
-- 🟢 ISC² Certified in Cybersecurity
-- ⚔️ Order of The Sword & Shield Scholar
-- 🏆 National Society of Leadership and Success Scholar
-- 🐦 Robinson Honors Program Scholar
-- 🔴 CompTIA Rising Star / Aspiring Tech Pro
-- 🟡 NISOD Scott Wright Student Essay Contest Winner
-- 🚗 Sandy Sansing Scholar
-- 🎖️ Pensacola State College Student Service Award
 
 ### 💬 Ask me about my giant, fluffy, Maine Coon [Cats](https://www.instagram.com/shadow.and.kira/)
 
