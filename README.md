@@ -10,6 +10,11 @@
 
 </div>
 
+### 📂 Popular Repos
+- 🗂️ [Cybersecurity-Information](https://github.com/CodebenderCate/Cybersecurity-Information): Collegiate Cyber Competitions, NCL Tips, Cybersecurity Conferences, Twitter Lists
+- 📝 [Notes](https://github.com/CodebenderCate/Notes): Linux+, PenTest+ and CySA+ notes, CISSP cheat sheet, Bug Bounty for Beginners, PenTesting Cheat Sheet, OS hardening script
+- 🚩 [Write-Ups](https://github.com/CodebenderCate/Write-Ups): NSA Codebreaker Challenge, SANS Holiday Hack Challenge / KringleCon, NICE Challenges
+
 ### 😄 Pronouns:
 - She/Her/Hers
 - Try/Me
