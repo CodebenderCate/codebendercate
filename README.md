@@ -6,28 +6,22 @@
 
 <div align="center" dir="auto">
 
-### 🔐 NSA Codebreaker Challenge 2026 Solver
-
-<a href="https://codebendercate.com"><img src="https://img.shields.io/badge/Visit-codebendercate.com-4ADE80?style=for-the-badge&labelColor=0B0F14" alt="Visit codebendercate.com"/></a>
-
-**[About](https://codebendercate.com/about/)** · **[CTFs](https://codebendercate.com/ctf/)** · **[Write-ups](https://codebendercate.com/writeups/)** · **[Learning](https://codebendercate.com/learning/)** · **[Gaming](https://codebendercate.com/gaming/)**
+## Visit [Codebendercate.com](https://codebendercate.com)
 
 </div>
 
-### 😄 Pronouns: She/Her/Hers · Try/Me · `permit pronoun any any`
+### 😄 Pronouns:
+- She/Her/Hers
+- Try/Me
+- `permit pronoun any any`
+
+### 🌟 Highlights
+- 🔐 NSA Codebreaker Challenge 2026 Solver
+- 🛡️ NCL 2025 Top 100
+- 🔴 CompTIA CySA+ ce certified
+- 🟢 ISC² Certified in Cybersecurity
+
 ### 💬 Ask me about my giant, fluffy, Maine Coon [Cats](https://www.instagram.com/shadow.and.kira/)
-
-### ⚡ Highlights
-- 🛡️ CompTIA CySA+ · ISC² Certified in Cybersecurity
-- 🎓 Cybersecurity and Information Assurance, MSCSIA (due Dec 2026)
-- 🪙 National Cyber League 2025: Top 100 & challenge coin
-- 🧩 Currently solving: 2026 SANS Holiday Hack
-- 🔭 Working on: ISACA CISM · CompTIA CSIE
-
-### 📂 My repos
-- [Write-Ups](https://github.com/CodebenderCate/Write-Ups): how I worked through past CTFs
-- [Notes](https://github.com/CodebenderCate/Notes): study notes and cheat sheets
-- [Cybersecurity Information](https://github.com/CodebenderCate/Cybersecurity-Information): competition, conference and NCL lists
 
 ### 🔗 Socials
 <p align="center">
