@@ -38,6 +38,7 @@
 - 🔴 CompTIA Rising Star / Aspiring Tech Pro
 - 🟡 NISOD Scott Wright Student Essay Contest Winner
 - 🚗 Sandy Sansing Scholar
+- 🎖️ Pensacola State College Student Service Award
 
 ### 💬 Ask me about my giant, fluffy, Maine Coon [Cats](https://www.instagram.com/shadow.and.kira/)
 
