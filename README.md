@@ -27,9 +27,10 @@
 
 <h2 align="center">Find Me Online</h2>
 
-<p align="center"><a href="https://codebendercate.com"><img src="https://img.shields.io/badge/CODEBENDERCATE.COM-5865F2?style=for-the-badge" alt="CODEBENDERCATE.COM"/></a></p>
-
-<p align="center"><a href="https://www.instagram.com/shadow.and.kira/"><img src="https://img.shields.io/badge/🐈_Catstagram_🐈-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Maine Coon Catstagram"/></a></p>
+<p align="center">
+  <a href="https://codebendercate.com"><img src="Files/Images/profile-pills/website-glow.svg" alt="CodebenderCate.com" width="310"/></a>&nbsp;
+  <a href="https://www.instagram.com/shadow.and.kira/"><img src="Files/Images/profile-pills/catstagram-glow.svg" alt="Maine Coon Catstagram" width="310"/></a>
+</p>
 
 <p align="center"><img src="Files/Images/circuit-divider.svg" alt="" width="100%"/></p>
 
