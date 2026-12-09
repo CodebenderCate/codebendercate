@@ -28,19 +28,6 @@
 <h2 align="center">Find Me Online</h2>
 
 <p align="center"><a href="https://codebendercate.com"><img src="https://img.shields.io/badge/CODEBENDERCATE.COM-5865F2?style=for-the-badge" alt="CODEBENDERCATE.COM"/></a></p>
-<p align="center">
-<a href="https://codebendercate.com/professional/"><img src="https://img.shields.io/badge/Professional-0A66C2?style=for-the-badge" alt="Professional"/></a>&nbsp;&nbsp;
-<a href="https://codebendercate.com/#projects"><img src="https://img.shields.io/badge/Projects-107C10?style=for-the-badge" alt="Projects"/></a>&nbsp;&nbsp;
-<a href="https://codebendercate.com/#tools"><img src="https://img.shields.io/badge/Tools-6364FF?style=for-the-badge" alt="Tools"/></a>&nbsp;&nbsp;
-<a href="https://codebendercate.com/ctf/"><img src="https://img.shields.io/badge/CTFs-148EFF?style=for-the-badge" alt="CTFs"/></a>
-</p>
-<p align="center">
-<a href="https://codebendercate.com/blog/"><img src="https://img.shields.io/badge/Blog-FF6719?style=for-the-badge" alt="Blog"/></a>&nbsp;&nbsp;
-<a href="https://codebendercate.com/resources/"><img src="https://img.shields.io/badge/Resources-36465D?style=for-the-badge" alt="Resources"/></a>&nbsp;&nbsp;
-<a href="https://codebendercate.com/connect/"><img src="https://img.shields.io/badge/Connect-0285FF?style=for-the-badge" alt="Connect"/></a>&nbsp;&nbsp;
-<a href="https://codebendercate.com/connect/#contact"><img src="https://img.shields.io/badge/Contact-0866FF?style=for-the-badge" alt="Contact"/></a>
-</p>
-<p align="center">My personal website brings together my projects, study notes, technical articles, CTF write-ups, learning resources, music and social profiles.<br/>Explore using the site directory or interactive terminal — try <code>help</code>, <code>ls</code>, <code>whoami</code> or <code>./play --music</code>.</p>
 
 <p align="center"><a href="https://www.instagram.com/shadow.and.kira/"><img src="https://img.shields.io/badge/🐈_Catstagram_🐈-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Maine Coon Catstagram"/></a></p>
 
