@@ -96,7 +96,7 @@
 * **Quality Improvements**: INFO-level logging with console output, timestamped config backups before every change, validated integrity checks, and a `--dry-run` flag to preview all changes without applying them.
 
 # The Script
-```py
+```python
 #!/usr/bin/env python3
 """
 Universal Linux Hardening & Security Tools Installer (2026)
