@@ -40,6 +40,8 @@
 <a href="https://codebendercate.com/connect/"><img src="https://img.shields.io/badge/Connect-0285FF?style=for-the-badge" alt="Connect"/></a>&nbsp;&nbsp;
 <a href="https://codebendercate.com/connect/#contact"><img src="https://img.shields.io/badge/Contact-0866FF?style=for-the-badge" alt="Contact"/></a>
 </p>
+<p align="center">My personal website brings together my projects, study notes, technical articles, CTF write-ups, learning resources, music and social profiles.<br/>Explore using the site directory or interactive terminal — try <code>help</code>, <code>ls</code>, <code>whoami</code> or <code>./play --music</code>.</p>
+
 <p align="center"><a href="https://www.instagram.com/shadow.and.kira/"><img src="https://img.shields.io/badge/🐈_Catstagram_🐈-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Maine Coon Catstagram"/></a></p>
 
 <p align="center"><img src="Files/Images/circuit-divider.svg" alt="" width="100%"/></p>
@@ -161,7 +163,7 @@
 <tr>
 <td align="center" valign="top" width="360">
   <a href="https://codebendercate.com/"><img src="Files/Images/profile-pills/codebendercate-com.svg" alt="codebendercate.com" height="36"/></a><br/><br/>
-  My personal hub for projects, cybersecurity tools and resources.<br/><br/>
+  My personal website for projects, technical articles, cybersecurity tools, music and personal interests.<br/><br/>
   Astro · Private · Live
 </td>
 <td align="center" valign="top" width="360">
@@ -233,7 +235,7 @@
 </td>
 <td align="center" valign="top" width="360">
   <a href="https://github.com/CodebenderCate/codebendercate/tree/main/Files/notes"><img src="https://img.shields.io/badge/Study%20Notes-7652B5?style=for-the-badge" alt="Study Notes" height="28"/></a><br/>
-  Study notes, certification resources and cheat sheets.
+  Study notes, certification resources and cheat sheets. Browse the searchable <a href="https://codebendercate.com/blog/">website knowledge base</a>.
 </td>
 </tr>
 <tr>
